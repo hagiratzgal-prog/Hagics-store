@@ -1,0 +1,13 @@
+HAGICS.S QRIS — QUICK CHECKLIST
+
+[ ] Replace assets/qris-placeholder.svg with your real QRIS image (e.g. assets/qris.png)
+[ ] Update QRIS_IMAGE_PATH in js/config.js
+[ ] Create Google Apps Script project
+[ ] Paste google-apps-script/Code.gs
+[ ] Run setupHagics() once and authorize
+[ ] Deploy as Web app (Execute as Me, access Anyone)
+[ ] Paste /exec URL into GOOGLE_SCRIPT_URL in js/config.js
+[ ] Test one order and confirm row + proof file in Sheets/Drive
+[ ] Verify actual payment in merchant account before marking DIBAYAR
+
+Important: static QRIS payment is manually verified; uploading proof does not confirm payment.
