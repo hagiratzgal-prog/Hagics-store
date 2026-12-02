@@ -147,7 +147,7 @@ nav a:hover,
       rgba(8, 9, 13, .45) 70%,
       rgba(8, 9, 13, .1) 100%
     ),
-    url("../assets/hero-background.jfif");
+    url("hero-background.jfif");
 
   background-size: 100% 100%, 48% 100%;
   background-position: center, right center;
@@ -318,7 +318,7 @@ nav a:hover,
                 rgba(8,9,13,0.15),
                 rgba(8,9,13,0.95) 75%
             ),
-            url("hero-background.jfif");
+            url("../assets/hero-background.jfif");
 
         background-size: 100% 100%, 100% auto;
         background-position: center, center top;
